@@ -1,4 +1,4 @@
-# 📊 E-Commerce Analytics Platform
+#  E-Commerce Analytics Platform
 
 > **Pipeline ETL completo + Dashboard BI interactivo** para análisis de datos de ventas e-commerce.  
 > Proyecto portfolio diseñado para demostrar habilidades de **Data Analyst / Junior Data Engineer**.
@@ -12,7 +12,7 @@
 
 ---
 
-## 🎯 ¿Qué problema resuelve?
+##  ¿Qué problema resuelve?
 
 Las empresas de e-commerce generan miles de transacciones diarias pero carecen de herramientas accesibles para convertir esos datos en decisiones. Este proyecto simula el flujo completo de datos de un negocio online real:
 
@@ -23,7 +23,7 @@ Las empresas de e-commerce generan miles de transacciones diarias pero carecen d
 
 ---
 
-## 🧰 Stack tecnológico
+##  Stack tecnológico
 
 | Capa | Tecnología | Uso |
 |------|-----------|-----|
@@ -35,7 +35,7 @@ Las empresas de e-commerce generan miles de transacciones diarias pero carecen d
 
 ---
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 ecommerce-analytics/
@@ -65,7 +65,7 @@ ecommerce-analytics/
 
 ---
 
-## ⚡ Cómo ejecutar el proyecto
+##  Cómo ejecutar el proyecto
 
 ### Prerrequisitos
 ```bash
@@ -86,7 +86,7 @@ python scripts/generate_data.py
 ```
 Salida esperada:
 ```
-🚀  Iniciando generación de datos sintéticos...
+  Iniciando generación de datos sintéticos...
 ✅  users.csv          →   5 000 registros
 ✅  products.csv       →      56 registros
 ✅  orders.csv         →  50 000 registros
@@ -99,11 +99,11 @@ Salida esperada:
 python scripts/etl_analysis.py
 ```
 ```
-📥  [EXTRACT]   Cargando datos crudos...
-🔧  [TRANSFORM] Limpiando y enriqueciendo...
-💾  [LOAD]      Volcando en SQLite → data/ecommerce.db
-📊  [ANALYTICS] Calculando métricas avanzadas...
-🎉  Pipeline ETL completado con éxito.
+  [EXTRACT]   Cargando datos crudos...
+ [TRANSFORM] Limpiando y enriqueciendo...
+ [LOAD]      Volcando en SQLite → data/ecommerce.db
+  [ANALYTICS] Calculando métricas avanzadas...
+  Pipeline ETL completado con éxito.
 ```
 
 ### 4 · Explorar las queries SQL
@@ -128,7 +128,7 @@ python -m http.server 8080
 
 ---
 
-## 📊 Funcionalidades del dashboard
+##  Funcionalidades del dashboard
 
 | Feature | Descripción |
 |---------|-------------|
@@ -146,7 +146,7 @@ python -m http.server 8080
 
 ---
 
-## 🧠 Queries SQL destacadas
+##  Queries SQL destacadas
 
 El fichero `sql/queries.sql` incluye 10 consultas analíticas avanzadas:
 
@@ -184,7 +184,7 @@ Consultas incluidas:
 
 ---
 
-## 🔄 Arquitectura del pipeline ETL
+##  Arquitectura del pipeline ETL
 
 ```
 [generate_data.py]          [etl_analysis.py]           [dashboard/]
@@ -207,7 +207,7 @@ Consultas incluidas:
 
 ---
 
-## 📈 KPIs demostrados (datos 2024)
+##  KPIs demostrados (datos 2024)
 
 | Métrica | Valor |
 |---------|-------|
@@ -222,7 +222,7 @@ Consultas incluidas:
 
 ---
 
-## 🚀 Habilidades demostradas (para CV / LinkedIn)
+##  Habilidades demostradas (para CV / LinkedIn)
 
 ### Data Engineering
 - ✅ Diseño e implementación de pipeline ETL completo
@@ -245,7 +245,7 @@ Consultas incluidas:
 
 ---
 
-## 🔮 Mejoras futuras
+##  Mejoras futuras
 
 - [ ] **Conectar a PostgreSQL** en lugar de SQLite para simular entorno productivo
 - [ ] **Apache Airflow** — orquestar el pipeline ETL como DAG diario
@@ -260,7 +260,7 @@ Consultas incluidas:
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
 
 Proyecto desarrollado como pieza de portfolio para demostrar competencias en:
 **Data Analysis · Data Engineering · Business Intelligence · SQL · Python**
