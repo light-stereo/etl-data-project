@@ -1,0 +1,176 @@
+{
+  "kpis": {
+    "total_revenue": 24896137.37,
+    "total_orders": 50000,
+    "valid_orders": 46992,
+    "avg_order_value": 529.8,
+    "cancellation_rate": 6.02,
+    "total_customers": 5000
+  },
+  "monthly_sales": [
+    {
+      "month": "2024-01",
+      "revenue": 2167662.96,
+      "orders": 3959
+    },
+    {
+      "month": "2024-02",
+      "revenue": 2069131.26,
+      "orders": 3832
+    },
+    {
+      "month": "2024-03",
+      "revenue": 2177439.78,
+      "orders": 4023
+    },
+    {
+      "month": "2024-04",
+      "revenue": 2015973.36,
+      "orders": 3806
+    },
+    {
+      "month": "2024-05",
+      "revenue": 2251315.59,
+      "orders": 4057
+    },
+    {
+      "month": "2024-06",
+      "revenue": 2157132.93,
+      "orders": 3751
+    },
+    {
+      "month": "2024-07",
+      "revenue": 1898674.14,
+      "orders": 4040
+    },
+    {
+      "month": "2024-08",
+      "revenue": 1837267.77,
+      "orders": 3899
+    },
+    {
+      "month": "2024-09",
+      "revenue": 2131575.11,
+      "orders": 3843
+    },
+    {
+      "month": "2024-10",
+      "revenue": 2283922.01,
+      "orders": 4102
+    },
+    {
+      "month": "2024-11",
+      "revenue": 1945713.35,
+      "orders": 3718
+    },
+    {
+      "month": "2024-12",
+      "revenue": 1960329.11,
+      "orders": 3962
+    }
+  ],
+  "sales_by_category": [
+    {
+      "category": "Electrónica",
+      "revenue": 8998703.62
+    },
+    {
+      "category": "Deportes",
+      "revenue": 7060833.81
+    },
+    {
+      "category": "Hogar",
+      "revenue": 6198414.02
+    },
+    {
+      "category": "Moda",
+      "revenue": 2175533.19
+    },
+    {
+      "category": "Belleza",
+      "revenue": 767333.41
+    },
+    {
+      "category": "Libros",
+      "revenue": 643197.65
+    },
+    {
+      "category": "Alimentación",
+      "revenue": 583141.79
+    }
+  ],
+  "top_products": [
+    {
+      "name": "Teclado Mecánico",
+      "category": "Electrónica",
+      "revenue": 2694886.52
+    },
+    {
+      "name": "Smartphone Pro",
+      "category": "Electrónica",
+      "revenue": 2148422.23
+    },
+    {
+      "name": "Laptop UltraSlim",
+      "category": "Electrónica",
+      "revenue": 1680517.78
+    },
+    {
+      "name": "Bicicleta Estática",
+      "category": "Deportes",
+      "revenue": 1645059.45
+    },
+    {
+      "name": "Mancuernas Adj.",
+      "category": "Deportes",
+      "revenue": 1204044.1
+    },
+    {
+      "name": "Freidora Aire",
+      "category": "Hogar",
+      "revenue": 1096460.53
+    },
+    {
+      "name": "Botella Térmica",
+      "category": "Deportes",
+      "revenue": 1060005.64
+    },
+    {
+      "name": "Silla Ergonómica",
+      "category": "Hogar",
+      "revenue": 1035236.66
+    },
+    {
+      "name": "Monitor Curvo",
+      "category": "Electrónica",
+      "revenue": 1015460.52
+    },
+    {
+      "name": "Robot Aspirador",
+      "category": "Hogar",
+      "revenue": 1001766.8
+    }
+  ],
+  "sales_by_channel": [
+    {
+      "channel": "Orgánico",
+      "revenue": 7455580.56
+    },
+    {
+      "channel": "Email",
+      "revenue": 5528387.13
+    },
+    {
+      "channel": "Redes Sociales",
+      "revenue": 4916513.25
+    },
+    {
+      "channel": "Paid Search",
+      "revenue": 4487617.34
+    },
+    {
+      "channel": "Directo",
+      "revenue": 2508039.09
+    }
+  ]
+}
